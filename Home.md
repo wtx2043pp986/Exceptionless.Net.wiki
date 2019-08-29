@@ -6,7 +6,7 @@
 
 ## 一般使用方式
 * [Client Configuration](Configuration)
-* [[Sending Events]](Sending-Events)
+* [Sending Events](Sending-Events)
 * [Troubleshooting](Troubleshooting)
 * [Upgrading](Upgrading)
 * [Requirements](Requirements)
