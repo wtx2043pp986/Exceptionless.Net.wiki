@@ -5,15 +5,15 @@
 .Net client支援ASP.Net、[MVC](https://www.nuget.org/packages/Exceptionless.Mvc/), [Web API](https://www.nuget.org/packages/Exceptionless.WebApi/)、[WPF](https://www.nuget.org/packages/Exceptionless.Wpf/)、WinForms, 、Console / Services。
 
 ## 一般使用方式
-* [[Client Configuration|configuration]]
-* [[Sending Events|sending-events]]
-* [[Troubleshooting|troubleshooting]]
-* [[Upgrading|upgrading]]
+* [Client Configuration](Configuration)
+* [[Sending Events]](Sending-Events)
+* [Troubleshooting](Troubleshooting)
+* [Upgrading](Upgrading)
 * [Requirements](Requirements)
 
 ## .NET範例
-* [[加入自訂套件|adding-plugins]]
-* [[Client端組態設定|client-configuration-values]]
-* [[關聯編號|https://github.com/exceptionless/Exceptionless/wiki/Reference-Ids]]
-* [[使用者資訊|https://github.com/exceptionless/Exceptionless/wiki/User-Sessions]]
-* [[自訂事件堆疊|https://github.com/exceptionless/Exceptionless/wiki/Custom-Event-Stacks]]
+* [加入自訂套件](Adding-Plugins)
+* [Client端組態設定](Client-Configuration-Values)
+* [關聯編號](https://github.com/exceptionless/Exceptionless/wiki/Reference-Ids)
+* [使用者資訊](https://github.com/exceptionless/Exceptionless/wiki/User-Sessions)
+* [自訂事件堆疊](https://github.com/exceptionless/Exceptionless/wiki/Custom-Event-Stacks)
